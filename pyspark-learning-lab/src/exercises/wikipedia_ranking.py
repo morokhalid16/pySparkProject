@@ -11,7 +11,7 @@ from pyspark import SparkConf, SparkContext
 class WikipediaArticle:
     title: str
     text: str
-    
+
     def mentions_language(self, lang):
         """
         Goal:
@@ -24,7 +24,6 @@ class WikipediaArticle:
 
         Hint:
         - Use Python membership: `x in some_list`
-        - Keep the same simple logic as the Scala version
           (do not use regex here).
         """
         pass
