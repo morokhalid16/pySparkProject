@@ -11,8 +11,7 @@ from pyspark import SparkConf, SparkContext
 class WikipediaArticle:
     title: str
     text: str
-
-    # Same logic as the Scala assignment (simple, not robust to "Scala,", etc.)
+    
     def mentions_language(self, lang):
         """
         Goal:
@@ -39,9 +38,6 @@ def load_lines():
     - Adjust the path if your dataset is stored somewhere else.
     - This function is already implemented for you.
     """
-    # Option A: dataset in the same folder as this script
-    # path = Path(__file__).resolve().parent / "wikipedia-grading.dat"
-
     # Option B: dataset in a data/ subfolder
     path = Path("data/wikipedia-grading.dat")
 

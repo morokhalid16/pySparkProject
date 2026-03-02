@@ -3,11 +3,15 @@
     "activeCommit": 0,
     "commits": [
         {
-            "activePatchIndex": 0,
+            "activePatchIndex": 1,
             "patches": [
                 {
                     "date": 1772418840410,
                     "content": "Index: \n===================================================================\n--- \n+++ \n"
+                },
+                {
+                    "date": 1772418928014,
+                    "content": "Index: \n===================================================================\n--- \n+++ \n@@ -10,10 +10,8 @@\n @dataclass\n class WikipediaArticle:\n     title: str\n     text: str\n-\n-    # Same logic as the Scala assignment (simple, not robust to \"Scala,\", etc.)\n     def mentions_language(self, lang):\n         \"\"\"\n         Goal:\n         Return True if the article text mentions `lang`, otherwise False.\n@@ -38,11 +36,8 @@\n     Notes:\n     - Adjust the path if your dataset is stored somewhere else.\n     - This function is already implemented for you.\n     \"\"\"\n-    # Option A: dataset in the same folder as this script\n-    # path = Path(__file__).resolve().parent / \"wikipedia-grading.dat\"\n-\n     # Option B: dataset in a data/ subfolder\n     path = Path(\"data/wikipedia-grading.dat\")\n \n     if not path.exists():\n"
                 }
             ],
             "date": 1772418840410,
