@@ -2,5 +2,6 @@ __pycache__/
 *.pyc
 .DS_Store
 venv/
-.pytest_cache/
-.py.json
+*.pytest_cache/
+*.py.json
+
